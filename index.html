@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio page built with semantic HTML5.">
+  <title>OM HARI SHARMA | Web Developer Portfolio</title>
+  <style>
+    /* Light styling so the page structure is easy to see */
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; line-height: 1.6; color: #1e293b; background: #f8fafc; }
+    header { background: #4f46e5; color: #fff; padding: 1rem 2rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem; }
+    header h1 { margin: 0; font-size: 1.5rem; }
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.25rem; }
+    nav a { color: #fff; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 960px; margin: 0 auto; padding: 1rem 1.5rem; }
+    section { padding: 2rem 0; border-bottom: 1px solid #e2e8f0; }
+    h2 { color: #4f46e5; margin-top: 0; }
+    .about { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; }
+    .about img { width: 160px; height: 160px; border-radius: 50%; }
+    .about p { flex: 1 1 300px; margin: 0; }
+    .skills-list { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none; padding: 0; }
+    .skills-list li { background: #e0e7ff; color: #3730a3; padding: .35rem .9rem; border-radius: 999px; font-weight: bold; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; }
+    article.card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden; }
+    article.card img { width: 100%; display: block; }
+    article.card div { padding: 1rem; }
+    article.card h3 { margin-top: 0; }
+    form { display: grid; gap: .9rem; max-width: 520px; }
+    label { font-weight: bold; }
+    input, textarea { width: 100%; padding: .6rem; border: 1px solid #94a3b8; border-radius: 6px; font: inherit; }
+    button { justify-self: start; background: #4f46e5; color: #fff; border: 0; padding: .7rem 1.4rem; border-radius: 6px; font-size: 1rem; cursor: pointer; }
+    button:hover { background: #4338ca; }
+    footer { background: #1e293b; color: #cbd5e1; text-align: center; padding: 1.2rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Your Name</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about">
+        <img src="images/profile.svg" alt="Illustrated profile avatar of the portfolio owner">
+        <p>
+          Hello! I am a <strong>web development enthusiast</strong> learning to build
+          clean, accessible and responsive websites. I enjoy turning ideas into working
+          pages using <em>HTML, CSS and JavaScript</em>. I am currently completing a
+          Web Development internship and am eager to keep growing as a developer.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Git &amp; GitHub</li>
+        <li>Responsive Design</li>
+        <li>VS Code</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+
+        <article class="card">
+          <img src="images/project1.svg" alt="Preview of a personal blog layout project">
+          <div>
+            <h3>Personal Blog</h3>
+            <p>A simple multi-page blog layout built with semantic HTML elements.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/project2.svg" alt="Preview of a recipe website project">
+          <div>
+            <h3>Recipe Website</h3>
+            <p>A recipe listing page using lists, images and a clear heading structure.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/project3.svg" alt="Preview of a product landing page project">
+          <div>
+            <h3>Landing Page</h3>
+            <p>A responsive product landing page with a hero banner and call to action.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Name. Built with HTML5.</p>
+  </footer>
+
+</body>
+</html>
